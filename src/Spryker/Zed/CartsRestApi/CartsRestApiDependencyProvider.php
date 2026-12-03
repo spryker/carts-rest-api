@@ -156,6 +156,9 @@ class CartsRestApiDependencyProvider extends AbstractBundleDependencyProvider
         return $container;
     }
 
+    /**
+     * @api
+     */
     protected function getQuoteCreatorPlugin(): QuoteCreatorPluginInterface
     {
         return new QuoteCreatorPlugin();
@@ -171,6 +174,8 @@ class CartsRestApiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\CartsRestApiExtension\Dependency\Plugin\QuoteCollectionExpanderPluginInterface>
      */
     protected function getQuoteCollectionExpanderPlugins(): array
@@ -188,6 +193,8 @@ class CartsRestApiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\CartsRestApiExtension\Dependency\Plugin\QuoteExpanderPluginInterface>
      */
     protected function getQuoteExpanderPlugins(): array
@@ -205,6 +212,8 @@ class CartsRestApiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\CartsRestApiExtension\Dependency\Plugin\CartItemMapperPluginInterface>
      */
     protected function getCartItemMapperPlugins(): array
@@ -222,6 +231,8 @@ class CartsRestApiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\CartsRestApiExtension\Dependency\Plugin\QuoteItemReadValidatorPluginInterface>
      */
     protected function getQuoteItemReadValidatorPlugins(): array
@@ -239,6 +250,8 @@ class CartsRestApiDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<int, \Spryker\Zed\CartsRestApiExtension\Dependency\Plugin\QuoteMergePersistentCartChangeExpanderPluginInterface>
      */
     protected function getQuoteMergePersistentCartChangeExpanderPlugins(): array
