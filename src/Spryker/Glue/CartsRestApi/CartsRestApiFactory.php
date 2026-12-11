@@ -63,7 +63,7 @@ use Spryker\Glue\CartsRestApi\Processor\Validator\CartsRestApiValidatorInterface
 use Spryker\Glue\Kernel\AbstractFactory;
 
 /**
- * @SuppressWarnings(PHPMD.CouplingBetweenObjects)
+ * @SuppressWarnings("PHPMD.CouplingBetweenObjects")
  *
  * @method \Spryker\Client\CartsRestApi\CartsRestApiClientInterface getClient()
  * @method \Spryker\Glue\CartsRestApi\CartsRestApiConfig getConfig()

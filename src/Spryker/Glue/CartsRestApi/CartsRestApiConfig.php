@@ -13,7 +13,7 @@ use Spryker\Shared\CartsRestApi\CartsRestApiConfig as CartsRestApiSharedConfig;
 use Symfony\Component\HttpFoundation\Response;
 
 /**
- * @SuppressWarnings(PHPMD.BooleanGetMethodName)
+ * @SuppressWarnings("PHPMD.BooleanGetMethodName")
  */
 class CartsRestApiConfig extends AbstractBundleConfig
 {

@@ -27,7 +27,7 @@ use Spryker\Service\Container\Attributes\Plugins;
 use Spryker\Service\Serializer\SerializerServiceInterface;
 
 /**
- * @SuppressWarnings(PHPMD.UnusedLocalVariable)
+ * @SuppressWarnings("PHPMD.UnusedLocalVariable")
  */
 class CartItemsStorefrontProcessor extends AbstractStorefrontProcessor
 {
