@@ -23,7 +23,7 @@
         "spryker/zed-request": "^3.6.0"
     },
     "require-dev": {
-        "spryker/api-platform": "^1.0.0",
+        "spryker/api-platform": "^1.61.0",
         "spryker/calculation": "*",
         "spryker/code-sniffer": "*",
         "spryker/container": "*",
@@ -71,6 +71,6 @@
         }
     },
     "conflict": {
-        "spryker/api-platform": "<1.23.0"
+        "spryker/api-platform": "<1.61.0"
     }
 }
